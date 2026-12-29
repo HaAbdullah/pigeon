@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: paradedb/paradedb:0.28.4-pg18
+    environment:
+      POSTGRES_USER: pigeon
+      POSTGRES_DB: pigeon
+      # No password is needed because the port is only open to this computer.
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pigeon-data:/var/lib/postgresql
+
+volumes:
+  pigeon-data:

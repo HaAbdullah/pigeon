@@ -4,7 +4,14 @@ version = "0.1.0"
 description = "Email retrieval engine and MCP server"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "google-api-python-client>=2.204.1",
+    "google-auth-oauthlib>=1.6.0",
+    "psycopg[binary]>=3.3.11",
+]
+
+[project.scripts]
+pigeon = "pigeon.cli:main"
 
 [dependency-groups]
 dev = ["pytest", "ruff"]
