@@ -19,7 +19,9 @@ Find the right email faster than the Gmail and Outlook connectors, including whe
 - [ ] Add keyword search (BM25) for exact names, numbers, and phrases.
 - [ ] Add vector search to find emails by meaning.
 - [ ] Merge both result lists, then rerank the top matches.
-- [ ] Expose search and get_thread as tools through an MCP server.
+- [ ] Support embedding and reranking models that run on the user's PC or through a hosted provider with an API key. Local is the default, because a hosted provider receives the email text.
+- [ ] Serve search and get_thread through a local API.
+- [ ] Expose both as tools through an MCP server that calls the API.
 - [ ] Import the same Enron emails into test Gmail and Outlook accounts.
 - [ ] Write and label 40 to 60 questions, from clear to vague.
 - [ ] Benchmark against Gmail search, the Gmail connector, and the Outlook connector.
