@@ -11,6 +11,18 @@ Email connectors can miss the right email when a prompt is vague or uses differe
 
 Find the right email faster than the Gmail and Outlook connectors, including when the prompt is vague or unclear.
 
+## Setup
+
+You need Docker, uv, and a Google OAuth client of type "Desktop app" in a project with the Gmail API turned on. Save the client file as `client_secret.json` in this folder.
+
+```
+docker compose up -d
+uv run pigeon login
+uv run pigeon sync
+```
+
+Pigeon asks for read-only access. Run `pigeon sync` again at any time to fetch only what changed.
+
 ## v1.0 Launch
 
 - [ ] Sync a Gmail inbox to Postgres, then fetch only new changes.
